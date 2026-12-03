@@ -349,3 +349,8 @@ Dashboard HTML interactivo que muestra rankings de inversión publicitaria en pr
   Mitre y La 100: Nov = Oct (estimado). Streaming sin dato.
 - 2026-12-03 (2): **OTRO DIA PERDIDO −25% en el valor por PNT** (pedido del usuario: quedaba muy arriba de Es Mi Sueño, no es
   real): $4.520.548 → **$3.390.411** por salida en Jun–Nov, mismas cantidades (Oct $481,4M, Nov $525,5M). Mayo sigue $600M informado.
+- 2026-12-03 (3): **MAGAZINE con facturación real** de la planilla por holding y mes de emisión (pasada por el usuario; copia en
+  el scratchpad `mag/b.xlsx`): Mar $30,9M · Abr $30,5M · May $46,3M · Jun $40,5M · Jul $39,9M · Ago $42,3M · Sep $48,1M ·
+  Oct $51,9M · Nov $38,6M. Segundos sin cambio (Nov = monitoreo AdInsight `magazine_13508.xlsx`, 99.059 seg Film), el $/seg
+  sale de facturado ÷ segundos. Nuevo `DETALLE` + `verDetalle()`: el nombre MAGAZINE es clickeable y abre un panel con lo
+  facturado por cliente Ene–Nov y el $ x segundo de cada cliente en Noviembre. Para sumar otro medio, agregar su clave en `DETALLE`.
