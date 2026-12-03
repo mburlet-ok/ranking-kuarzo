@@ -347,3 +347,5 @@ Dashboard HTML interactivo que muestra rankings de inversión publicitaria en pr
   TV aire = PNTs (no-Film) de Nov × valor por salida de Octubre; canales y radios = segundos de Oct × (Nov/Oct del informe)
   × tarifa de Oct; LN+ y A24 = Oct × variación promedio de TN, C5N y Canal 26 (−9,4%). Telefe, Canal 13, Canal 9, América,
   Mitre y La 100: Nov = Oct (estimado). Streaming sin dato.
+- 2026-12-03 (2): **OTRO DIA PERDIDO −25% en el valor por PNT** (pedido del usuario: quedaba muy arriba de Es Mi Sueño, no es
+  real): $4.520.548 → **$3.390.411** por salida en Jun–Nov, mismas cantidades (Oct $481,4M, Nov $525,5M). Mayo sigue $600M informado.
