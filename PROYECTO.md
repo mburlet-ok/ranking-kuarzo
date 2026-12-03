@@ -338,3 +338,12 @@ Dashboard HTML interactivo que muestra rankings de inversión publicitaria en pr
   Septiembre (`fuente:'canal'`, como Blender/Bondi). Nueva solapa **Namings** (`NAMINGS` + `buildNamings()`), montos en
   dólares informados: Changomás (River, Mas Monumental) **US$ 5M** y Movistar Arena **US$ 4M** — no se pasaron a pesos ni se
   dijo el período. Subtítulo del encabezado pasa a "Marzo a Septiembre 2026".
+- 2026-12-03: **Noviembre 2026** (preliminar) sobre la carga de Octubre del 13/11 (se respetan sus ajustes: Intrusos, RCV,
+  Cinecanal/Cinemax −35%, canales informados). Nuestros: plata de la hoja FC de `GRILLA NOVIEMBRE 2026 30.xlsx`
+  (EMS $639,9M, LCR $211,6M, TC $102,3M, BAG $126,8M, Corta $416,5M, CDP $96,4M, Barbarrosa $263,5M, PH $284,7M,
+  PB $58,4M, Arriba América $3,25M, KZO $90,1M, MIX TV $30,3M, AFAKOT/RCV $139,2M). **NOW pasa a fila propia en Radios** y
+  Urbana se reexpresa Jul–Nov sin NOW con las columnas de la grilla del 30/11 (Urbana Nov = "urb hoy" $838,2M, NOW Nov $51,6M).
+  Terceros desde AdInsight (informes "TV aire programa x tipo aviso" y "Pay TV y Radio por vehiculo" con Nov agregado):
+  TV aire = PNTs (no-Film) de Nov × valor por salida de Octubre; canales y radios = segundos de Oct × (Nov/Oct del informe)
+  × tarifa de Oct; LN+ y A24 = Oct × variación promedio de TN, C5N y Canal 26 (−9,4%). Telefe, Canal 13, Canal 9, América,
+  Mitre y La 100: Nov = Oct (estimado). Streaming sin dato.
