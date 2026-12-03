@@ -119,6 +119,9 @@ td.money span.sub{font-style:normal}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media(max-width:900px){.grid2{grid-template-columns:1fr}}
 .det-link{color:var(--accent2);cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
+.det-tag{display:table;margin:5px 0 2px;padding:2px 8px;border-radius:4px;background:#dc2626;color:#fff;font-size:10px;font-weight:700;letter-spacing:.04em;cursor:pointer;vertical-align:middle;animation:detpulse 1.6s ease-in-out infinite;white-space:nowrap}
+.det-tag:hover{background:#b91c1c}
+@keyframes detpulse{0%,100%{box-shadow:0 0 0 0 rgba(220,38,38,.55)}50%{box-shadow:0 0 0 5px rgba(220,38,38,0)}}
 .det-bg{position:fixed;inset:0;background:rgba(15,23,42,.45);display:flex;align-items:flex-start;justify-content:center;z-index:999;padding:40px 16px;overflow:auto}
 .det-box{background:var(--card);border-radius:14px;max-width:1180px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.25);padding:20px 22px}
 .det-box h3{font-size:1.05rem;margin-bottom:4px}.det-box .det-src{font-size:.72rem;color:var(--muted);margin-bottom:14px;line-height:1.4}
@@ -314,7 +317,7 @@ function buildSection(cat,cfg){
 
   d.forEach((p,i)=>{
     const rc=i===0?'r1':i===1?'r2':i===2?'r3':'';
-    h+=`<tr class="${rc}"><td class="rank">${i+1}</td><td class="name">${DETALLE[p.nombre]?`<a class="det-link" onclick="verDetalle('${p.nombre}')">${p.nombre} ›</a>`:p.nombre}${p.kuarzo?' <span class="kzo">KUARZO</span>':''}${p.nota?` <span class="nota" title="${p.nota.replace(/"/g,'&quot;')}">i</span>`:''}</td>`;
+    h+=`<tr class="${rc}"><td class="rank">${i+1}</td><td class="name">${DETALLE[p.nombre]?`<a class="det-link" onclick="verDetalle('${p.nombre}')">${p.nombre} ›</a><span class="det-tag" onclick="verDetalle('${p.nombre}')">▸ TOCAR PARA VER FACTURACIÓN REAL DEL CANAL</span>`:p.nombre}${p.kuarzo?' <span class="kzo">KUARZO</span>':''}${p.nota?` <span class="nota" title="${p.nota.replace(/"/g,'&quot;')}">i</span>`:''}</td>`;
     if(conRat) h+= p.rating!=null ? `<td class="num rat" title="${p.rating_hist||RC.src}">${RC.fmt(p)}</td>` : `<td class="num rat nod" title="${RC.nd[p.rating_nd]||''}">${p.rating_nd==='aire'?'aire':'—'}</td>`;
     mons.forEach(m=>{
       const val=V.val(p,m.k), inv=p[m.k+'_inv'];
