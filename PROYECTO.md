@@ -357,3 +357,6 @@ Dashboard HTML interactivo que muestra rankings de inversión publicitaria en pr
 - 2026-12-16: pedido del usuario: **TELEFE = PNTs + tanda, abierto: PNTs $4.300M + tanda $6.700M** (total $11.000M sin cambio,
   Sep–Nov). Nuevo campo `sub` en DATA (etiqueta roja `.sub-tag` bajo el nombre); nota de la fila actualizada; en
   `INFO.canales` Telefe pasa a tanda 6.700 / total 11.000.
+- 2026-12-16 (2): pedido del usuario: el resto de Canales es **solo tanda, sin PNTs** → etiqueta gris "Solo tanda (sin PNTs)"
+  (`sub` + `.sub-tag.gris`) en todas las filas menos TELEFE (PNTs+tanda), CANAL 9 y AMERICA (sus notas dicen tanda + PNTs:
+  C9 $2.000M con $1.200M de tanda, América $2.300M con $1.500M de tanda) — consultado al usuario.
