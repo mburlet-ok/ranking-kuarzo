@@ -371,5 +371,5 @@ Dashboard HTML interactivo que muestra rankings de inversión publicitaria en pr
   Jul–Nov en `proyM`. Nuevo bloque `buildStreamEst()` en la solapa Streaming: Nov ≈ **$3.599M** (1.538 PNTs, $2,3M prom.),
   +21% Abr→Nov sin La Fábrica. Ojo: Bondi y Blender informaron bastante menos que lo que daba el monitor → los grandes
   podrían estar sobreestimados. Script: scratchpad `stream_est.py`.
-- 2026-12-16 (5): pedido del usuario: **tarifa promedio por PNT de LUZU $3,4M y OLGA $2,3M** en Jul–Nov (mismos PNTs; Mar–Jun
-  sin tocar). Luzu Nov $1.826M, Olga Nov $796M; total streaming Nov ≈ $3.844M, +30,6% Abr→Nov sin La Fábrica.
+- 2026-12-16 (5): pedido del usuario: **tarifa promedio por PNT de LUZU $3,8M y OLGA $3,1M** (primero 3,4M/2,3M, corregido enseguida) en Jul–Nov (mismos PNTs; Mar–Jun
+  sin tocar). Luzu Nov $2.041M, Olga Nov $1.073M; total streaming Nov ≈ $4.336M, +49,1% Abr→Nov sin La Fábrica.
