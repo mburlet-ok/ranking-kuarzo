@@ -363,3 +363,11 @@ Dashboard HTML interactivo que muestra rankings de inversión publicitaria en pr
 - 2026-12-16 (3): el usuario confirma que **CANAL 9 y AMERICA están cargados solo con tanda** → también "Solo tanda (sin PNTs)"
   y nota corregida (antes decía tanda + PNTs). Queda solo TELEFE con PNTs + tanda. `INFO.canales` (cifras originales
   informadas por los canales) sin tocar.
+- 2026-12-16 (4): **Streaming Jul–Nov estimado = PNTs × tarifa** (pedido del usuario: estimar cómo vienen facturando y cuánto
+  facturan hoy). PNTs: promedio Mar–Abr (monitor) movido con el **índice de PNTs medidos de terceros en TV aire** (Jun=100:
+  Mar 95 · Abr 81 · Jul 92 · Ago 94 · Sep 97 · Oct 103 · Nov 105). Tarifa = $ por PNT de Abril +10% (regla de Junio). BONDI,
+  BLENDER y LA FABRICA anclados en su Septiembre informado (Sep plata real, resto con el índice); La Fábrica con tarifa
+  supuesta = Telefe Stream ($2,2M). May/Jun sin tocar (proyección original). GELATINA sin dato. Fuente `estream` en `OBS`,
+  Jul–Nov en `proyM`. Nuevo bloque `buildStreamEst()` en la solapa Streaming: Nov ≈ **$3.599M** (1.538 PNTs, $2,3M prom.),
+  +21% Abr→Nov sin La Fábrica. Ojo: Bondi y Blender informaron bastante menos que lo que daba el monitor → los grandes
+  podrían estar sobreestimados. Script: scratchpad `stream_est.py`.
