@@ -373,3 +373,6 @@ Dashboard HTML interactivo que muestra rankings de inversión publicitaria en pr
   podrían estar sobreestimados. Script: scratchpad `stream_est.py`.
 - 2026-12-16 (5): pedido del usuario: **tarifa promedio por PNT de LUZU $3,8M y OLGA $3,1M** (primero 3,4M/2,3M, corregido enseguida) en Jul–Nov (mismos PNTs; Mar–Jun
   sin tocar). Luzu Nov $2.041M, Olga Nov $1.073M; total streaming Nov ≈ $4.336M, +49,1% Abr→Nov sin La Fábrica.
+- 2026-12-16 (6): pedido del usuario: **Anunciantes por Plataforma sin mes** (se sacó la columna Mes, el "Mayo & Junio" del
+  título, el KPI Periodo y el conteo por mes). Los registros repetidos entre meses (mismo programa + anunciante + formato) se
+  muestran una sola vez (`ADVU`): 212 → 180. `ADV_STREAMING` sigue guardando el mes.
