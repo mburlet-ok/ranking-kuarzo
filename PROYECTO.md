@@ -360,3 +360,6 @@ Dashboard HTML interactivo que muestra rankings de inversión publicitaria en pr
 - 2026-12-16 (2): pedido del usuario: el resto de Canales es **solo tanda, sin PNTs** → etiqueta gris "Solo tanda (sin PNTs)"
   (`sub` + `.sub-tag.gris`) en todas las filas menos TELEFE (PNTs+tanda), CANAL 9 y AMERICA (sus notas dicen tanda + PNTs:
   C9 $2.000M con $1.200M de tanda, América $2.300M con $1.500M de tanda) — consultado al usuario.
+- 2026-12-16 (3): el usuario confirma que **CANAL 9 y AMERICA están cargados solo con tanda** → también "Solo tanda (sin PNTs)"
+  y nota corregida (antes decía tanda + PNTs). Queda solo TELEFE con PNTs + tanda. `INFO.canales` (cifras originales
+  informadas por los canales) sin tocar.
