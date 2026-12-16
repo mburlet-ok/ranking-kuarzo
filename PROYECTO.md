@@ -354,3 +354,6 @@ Dashboard HTML interactivo que muestra rankings de inversión publicitaria en pr
   Oct $51,9M · Nov $38,6M. Segundos sin cambio (Nov = monitoreo AdInsight `magazine_13508.xlsx`, 99.059 seg Film), el $/seg
   sale de facturado ÷ segundos. Nuevo `DETALLE` + `verDetalle()`: el nombre MAGAZINE es clickeable y abre un panel con lo
   facturado por cliente Ene–Nov y el $ x segundo de cada cliente en Noviembre. Para sumar otro medio, agregar su clave en `DETALLE`.
+- 2026-12-16: pedido del usuario: **TELEFE = PNTs + tanda, abierto: PNTs $4.300M + tanda $6.700M** (total $11.000M sin cambio,
+  Sep–Nov). Nuevo campo `sub` en DATA (etiqueta roja `.sub-tag` bajo el nombre); nota de la fila actualizada; en
+  `INFO.canales` Telefe pasa a tanda 6.700 / total 11.000.
